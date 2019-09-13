@@ -8,19 +8,16 @@
 「ログデータ」フォルダ内の「YYYYMM」フォルダに「YYYYMM.csv」という名称で出力します。  
 「YYYYMM」は入力ファイルのフォルダと同一です。  
 # 使用方法
-Codeタブの「Clone or download」をクリックし、URLをコピーしてください。
-![am_clone_cp](https://user-images.githubusercontent.com/24307469/64830541-eb2ba080-d60b-11e9-9659-52a7544083e1.png)  
+Codeタブの「Download ZIP」をクリックし、ダウンロードされたZIPファイルの中の「attendance_management-master」フォルダをARONASの「ログデータ」フォルダのある場所にコピーしてください。
+![am_input_dir](https://user-images.githubusercontent.com/24307469/64840960-3fe51080-d638-11e9-998c-63e5bc6652f2.png)  
+  
+![am_download](https://user-images.githubusercontent.com/24307469/64842262-9fddb600-d63c-11e9-9aa8-809afeae9391.png)  
   
 R Studioを起動し、メニューのFile - New projectを選択してください。  
 ![am_R_new_proj](https://user-images.githubusercontent.com/24307469/64830624-6bea9c80-d60c-11e9-9d57-ab97623cb197.png)  
   
-Version Control - Git を選択し、「Repository URL」にコピーしたURLを貼り付けてください。  
-Project directory nameは自動で設定されます。  
-「Create project as subdirectory of」はARONASの「ログデータ」フォルダのある場所を指定してください。  
-![am_repo_url](https://user-images.githubusercontent.com/24307469/64830712-e9aea800-d60c-11e9-9712-1619836a9e9f.png)  
-  
-Create Projectをクリックすると「ログデータ」フォルダと同じ場所に「attendance_management」フォルダがダウンロードされます。  
-![am_create_proj](https://user-images.githubusercontent.com/24307469/64831110-195eaf80-d60f-11e9-96b3-d228b5ceabda.png)  
+Existing Directoryを選択し、Project working directoryに「attendance_management-master」フォルダを指定してCreate Projectをクリックしてください。  
+![am_dir](https://user-images.githubusercontent.com/24307469/64842531-6ce7f200-d63d-11e9-9ad6-2d38101773af.png)  
   
 R StudioのメニューのFile - Open Fileを選択し、「attendance_management.R」を開いてください。  
 ![am_openfile](https://user-images.githubusercontent.com/24307469/64831400-79098a80-d610-11e9-8d33-4d8c4088f209.png)  
